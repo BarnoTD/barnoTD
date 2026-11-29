@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"When people reach the halfway mark of a long ordeal, how do they feel? Does being only halfway there make them despair? Or do they feel relief at making it halfway there? Most people have to feel one way or the other, and both emotions create an opening in their hearts. That's why I pushed myself this far."</i>
-    <br>— Hachiman Hikigaya (My Teen Romantic Comedy SNAFU TOO!)
+    <i>"There are things people can't accept, even if they do understand them."</i>
+    <br>— Athrun Zala (Mobile Suit Gundam SEED)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/yahari/images/2/21/Portal-hachiman.png/revision/latest?cb=20260103043557" height="250"style="border-radius:8px;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Athrun_Zala_002.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
