@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"The more fun I have, the more it'll hurt when we part ways. I know that all too well."</i>
-    <br>— Hishiro Chizuru (ReLIFE)
+    <i>"People in reality spout off all in unison about love and friendship but in fact it's a dirty little world full of lies and desires, isn't it?"</i>
+    <br>— Satou Tatsuhiro (Welcome to the N.H.K.)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/relife/images/d/d8/Hishiro_Anime.jpg/revision/latest/scale-to-width/360?cb=20171115201054" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/welcometothenhk/images/b/ba/Satou_Anime.png/revision/latest/scale-to-width/360?cb=20251102201542" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
