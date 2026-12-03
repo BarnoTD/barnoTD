@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Until just recently, the stars were something I only saw by myself."</i>
-    <br>— Takashi Natsume (Natsume Yuujinchou)
+    <i>""Isn't it okay? Even if you and someone meet for just a moment, that moment passes by...You might meet again somewhere, isn't that okay?""</i>
+    <br>— Lebanon (Darker than Black: Gemini of the Meteor)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/natsumeyuujinchou/images/6/66/Takashi_Natsume.png/revision/latest/scale-to-width-down/1200?cb=20190625152004" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/d__/images/0/0b/S2E4_Lebanon_and_Suou_Pavlichenko.png/revision/latest?cb=20160801220551&path-prefix=darkerthanblack" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
