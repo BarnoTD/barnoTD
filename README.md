@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>""Isn't it okay? Even if you and someone meet for just a moment, that moment passes by...You might meet again somewhere, isn't that okay?""</i>
-    <br>— Lebanon (Darker than Black: Gemini of the Meteor)
+    <i>"Why does everything you say makes me wanna bash your face in?"</i>
+    <br>— Kazuma Kuwabara (Yu Yu Hakusho)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/d__/images/0/0b/S2E4_Lebanon_and_Suou_Pavlichenko.png/revision/latest?cb=20160801220551&path-prefix=darkerthanblack" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/yuyuhakusho/images/5/52/Kuwabara_%282018_OVA%29_1.png/revision/latest?cb=20240520192935" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
