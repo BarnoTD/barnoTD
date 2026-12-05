@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Why does everything you say makes me wanna bash your face in?"</i>
-    <br>— Kazuma Kuwabara (Yu Yu Hakusho)
+    <i>"People get corrupted. Not even saints and heroes are safe. There's nothing you can do to prevent it. That's our salvation."</i>
+    <br>— Yuuki Shinjuurou (Un-Go)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/yuyuhakusho/images/5/52/Kuwabara_%282018_OVA%29_1.png/revision/latest?cb=20240520192935" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/un-go/images/b/bd/Shinjuro_Yuki_anime.png/revision/latest?cb=20111113143653" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
