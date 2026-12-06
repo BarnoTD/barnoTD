@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"People get corrupted. Not even saints and heroes are safe. There's nothing you can do to prevent it. That's our salvation."</i>
-    <br>— Yuuki Shinjuurou (Un-Go)
+    <i>"I'll ward off the water from above, can you handle the water on the ground? We'll work together, it's a good thing there are two of us here. This plan would be impossible alone. Quite an obstacle."</i>
+    <br>— Death the Kid (Soul Eater)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/un-go/images/b/bd/Shinjuro_Yuki_anime.png/revision/latest?cb=20111113143653" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/souleater/images/0/0e/Death_the_Kid_%28Pre-Timeskip%29_Profile.png/revision/latest?cb=20130626171741" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
