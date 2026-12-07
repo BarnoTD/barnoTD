@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"I'll ward off the water from above, can you handle the water on the ground? We'll work together, it's a good thing there are two of us here. This plan would be impossible alone. Quite an obstacle."</i>
-    <br>— Death the Kid (Soul Eater)
+    <i>"He appeared right in front of me, and he wasn't a demon... but what looked like a human. As if he'd been yanked from before into the present unchanged. I gazed at him and for a second... I forgot to kill him."</i>
+    <br>— Guts (Berserk)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/souleater/images/0/0e/Death_the_Kid_%28Pre-Timeskip%29_Profile.png/revision/latest?cb=20130626171741" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/berserk/images/4/40/Manga_V38_Guts.png/revision/latest/thumbnail/width/360/height/450?cb=20170919104357" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
