@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"He appeared right in front of me, and he wasn't a demon... but what looked like a human. As if he'd been yanked from before into the present unchanged. I gazed at him and for a second... I forgot to kill him."</i>
-    <br>— Guts (Berserk)
+    <i>"If someone didn't have any pride, wouldn't they also be lacking in self-confidence? If someone was free of greed, wouldn't they have trouble supporting their family? And if people didn't envy one another, wouldn't they stop inventing new things?"</i>
+    <br>— Eru Chitanda (Hyouka)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/berserk/images/4/40/Manga_V38_Guts.png/revision/latest/thumbnail/width/360/height/450?cb=20170919104357" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/hyouka/images/c/c2/Eru_chitanda_1.jpg/revision/latest/thumbnail/width/360/height/360?cb=20260727010638" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
