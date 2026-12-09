@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"If someone didn't have any pride, wouldn't they also be lacking in self-confidence? If someone was free of greed, wouldn't they have trouble supporting their family? And if people didn't envy one another, wouldn't they stop inventing new things?"</i>
-    <br>— Eru Chitanda (Hyouka)
+    <i>"*To the twins* We've had enough of this! You're both to blame for this fight! Hika-chan and Kao-chan, I want you to make up and go halfsies on this cake, okay? But, I want to have a piece too, so I guess we're gonna have to go thirdsies. We're not going to be able to split the strawberry on top though. What should we do? Maybe I should just take it. After all, strawberries are my favorite. Oh, I forgot to ask, Hika-chan, Kao-chan, do you like strawberries?"</i>
+    <br>— Mitsukuni Haninozuka (Ouran High School Host Club)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/hyouka/images/c/c2/Eru_chitanda_1.jpg/revision/latest/thumbnail/width/360/height/360?cb=20260727010638" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/ouran/images/c/c6/Honey.png/revision/latest?cb=20130627210942" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
