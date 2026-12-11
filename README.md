@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"The best way to write a realistic romance is to first be in love. Everyone can write a love story from their life."</i>
-    <br>— Lida Ayano (The Pet Girl of Sakurasou)
+    <i>"Everyone is sacrificing something precious to them in order to save something else. Is that the reason for human action?"</i>
+    <br>— Shijima Kurookano (Nabari no Ou)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/sakurasounopetnakanojo/images/9/95/Ayano_Iida.jpg/revision/latest?cb=20180704204440" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/nabarinoou/images/4/43/Shijima.png/revision/latest?cb=20180217130357" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
