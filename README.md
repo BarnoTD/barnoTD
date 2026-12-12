@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Everyone is sacrificing something precious to them in order to save something else. Is that the reason for human action?"</i>
-    <br>— Shijima Kurookano (Nabari no Ou)
+    <i>"Food is a gift from god. Spices are a gift from the devil. It looks like it was a bit too spicy for you."</i>
+    <br>— Sanji (One Piece)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/nabarinoou/images/4/43/Shijima.png/revision/latest?cb=20180217130357" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240122012744" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
