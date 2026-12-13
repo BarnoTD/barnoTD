@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Food is a gift from god. Spices are a gift from the devil. It looks like it was a bit too spicy for you."</i>
-    <br>— Sanji (One Piece)
+    <i>"Rather than regret doing nothing, regret something that you've done."</i>
+    <br>— Tenma Tsukamoto (School Rumble)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20240122012744" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/schoolrumble/images/7/75/Tenma-0.jpg/revision/latest?cb=20160717192820" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
