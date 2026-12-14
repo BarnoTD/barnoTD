@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Rather than regret doing nothing, regret something that you've done."</i>
-    <br>— Tenma Tsukamoto (School Rumble)
+    <i>"Reflecting upon death, one appreciates life. If that’s the case, does it take a mistake for people to choose the right path? Behold the brilliance of the heavens burdened with sin."</i>
+    <br>— Mobile Suit Gundam 00 (Mobile Suit Gundam 00)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/schoolrumble/images/7/75/Tenma-0.jpg/revision/latest?cb=20160717192820" height="250"style="border-radius:8px;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/2/21/MobileSuitGundam00Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
