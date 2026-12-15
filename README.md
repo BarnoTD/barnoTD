@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Reflecting upon death, one appreciates life. If that’s the case, does it take a mistake for people to choose the right path? Behold the brilliance of the heavens burdened with sin."</i>
-    <br>— Mobile Suit Gundam 00 (Mobile Suit Gundam 00)
+    <i>"People become stronger because they have things they cannot forget. That's what you call growth."</i>
+    <br>— Tsunade (Naruto)
   </blockquote>
-  <img src="https://upload.wikimedia.org/wikipedia/en/2/21/MobileSuitGundam00Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/all-worlds-alliance/images/5/5a/8-83829_senju-tsunade-random-pinterest-boruto-and-naruto-png.png/revision/latest?cb=20190502024736" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
