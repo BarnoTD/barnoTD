@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"People become stronger because they have things they cannot forget. That's what you call growth."</i>
-    <br>— Tsunade (Naruto)
+    <i>"You all underestimate humans. Individually, they may appear weak, but that is not the case. What we need to recognize is that humans are a single life-form comprised of millions of individuals. Besides their individual brains, humans possess a different "brain" of enormous magnitude. The moment we act in opposition to that brain, we will lose."</i>
+    <br>— Tamura Reiko (Parasyte: The Maxim)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/all-worlds-alliance/images/5/5a/8-83829_senju-tsunade-random-pinterest-boruto-and-naruto-png.png/revision/latest?cb=20190502024736" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/kiseijuu/images/a/a7/Reiko_Tamura.PNG/revision/latest?cb=20201124052719" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
