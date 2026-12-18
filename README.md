@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Leave this guy's key to me, I'll do what you cant do; you do what I can't do. Think carefully! Read the situation. If you're here, there's got to be a way Robin-chan can be saved! Usopp!"</i>
-    <br>— Sanji (One Piece)
+    <i>"If you have a wish, don't go back to the past and redo everything. If you want to change yourself, don't change the past, but change who you are now!"</i>
+    <br>— Emiya Shirou (Fate/stay night)
   </blockquote>
-  <img src="https://upload.wikimedia.org/wikipedia/en/a/aa/Sanji_%28One_Piece%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/2/24/ShirouEmiya2004.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
