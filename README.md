@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"If you have a wish, don't go back to the past and redo everything. If you want to change yourself, don't change the past, but change who you are now!"</i>
-    <br>— Emiya Shirou (Fate/stay night)
+    <i>"I have nothing but me. I'll give you myself. You can use me however you like for the rest of my life. (To Shigure)"</i>
+    <br>— Sohma Rin (Fruits Basket)
   </blockquote>
-  <img src="https://upload.wikimedia.org/wikipedia/en/2/24/ShirouEmiya2004.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
+  <img src="https://preview.redd.it/rin-appreciation-post-v0-1aan2sfn1ame1.jpeg?auto=webp&s=bea7949e2d091f7a37cf9d5cbcc2d7c65d314f28" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
