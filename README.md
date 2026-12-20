@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"I have nothing but me. I'll give you myself. You can use me however you like for the rest of my life. (To Shigure)"</i>
-    <br>— Sohma Rin (Fruits Basket)
+    <i>"The Santa that showed up at my Kindergarden Christmas festival? I knew he was fake. And I never saw Mommy kissing Santa Claus, either. But I have to say, even as a little kid I knew better to believe in some old man who worked only one day a year."</i>
+    <br>— Kyon (The Melancholy of Haruhi Suzumiya)
   </blockquote>
-  <img src="https://preview.redd.it/rin-appreciation-post-v0-1aan2sfn1ame1.jpeg?auto=webp&s=bea7949e2d091f7a37cf9d5cbcc2d7c65d314f28" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/haruhi/images/f/f7/Kyon_Profile.png/revision/latest?cb=20240113071352" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
