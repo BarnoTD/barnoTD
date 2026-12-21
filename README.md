@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"The Santa that showed up at my Kindergarden Christmas festival? I knew he was fake. And I never saw Mommy kissing Santa Claus, either. But I have to say, even as a little kid I knew better to believe in some old man who worked only one day a year."</i>
-    <br>— Kyon (The Melancholy of Haruhi Suzumiya)
+    <i>"Death is the end of everything. Your past and future will be lost in an instant where there will be no second chance. However as long as you live there will be a chance of pulling a win."</i>
+    <br>— Kazuma Yagami (Kaze no Stigma)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/haruhi/images/f/f7/Kyon_Profile.png/revision/latest?cb=20240113071352" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/stigma/images/4/48/Kazuma_Yagami.png/revision/latest?cb=20230923052846" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
