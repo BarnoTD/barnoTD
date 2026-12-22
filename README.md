@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Death is the end of everything. Your past and future will be lost in an instant where there will be no second chance. However as long as you live there will be a chance of pulling a win."</i>
-    <br>— Kazuma Yagami (Kaze no Stigma)
+    <i>"Being able to cry for his companion. I was thinking you couldn't cry, nor did you have a heart. But in that case why... even a little... don't you share that feeling... with all the people you kill !!"</i>
+    <br>— Gon Freecss (Hunter x Hunter)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/stigma/images/4/48/Kazuma_Yagami.png/revision/latest?cb=20230923052846" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/hunterxhunter/images/3/3e/HxH2011_EP147_Gon_Portrait.png/revision/latest?cb=20230904181801" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
