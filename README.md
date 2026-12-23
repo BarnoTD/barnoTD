@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Being able to cry for his companion. I was thinking you couldn't cry, nor did you have a heart. But in that case why... even a little... don't you share that feeling... with all the people you kill !!"</i>
-    <br>— Gon Freecss (Hunter x Hunter)
+    <i>"It looked like it was going to be germ warfare, but the Bacterian fight got me ready for that."</i>
+    <br>— Krillin (Dragon Ball)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/hunterxhunter/images/3/3e/HxH2011_EP147_Gon_Portrait.png/revision/latest?cb=20230904181801" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/dragonball/images/5/54/Krillin_DB_Episode_134.png/revision/latest?cb=20241210001054" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
