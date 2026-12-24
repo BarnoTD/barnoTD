@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"It looked like it was going to be germ warfare, but the Bacterian fight got me ready for that."</i>
-    <br>— Krillin (Dragon Ball)
+    <i>"You'll only realize that you truly love someone if they already caused you enormous pain. Your enemies can never hurt you the way your loved ones can. It's the people close to your heart that can give you the most piercing wound. Love is a double-edged sword, it can heal the wound faster or it can sink the blade even deeper."</i>
+    <br>— Kenshin Himura (Rurouni Kenshin)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/dragonball/images/5/54/Krillin_DB_Episode_134.png/revision/latest?cb=20241210001054" height="250"style="border-radius:8px;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/7/7d/Tomo1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
