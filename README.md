@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"You'll only realize that you truly love someone if they already caused you enormous pain. Your enemies can never hurt you the way your loved ones can. It's the people close to your heart that can give you the most piercing wound. Love is a double-edged sword, it can heal the wound faster or it can sink the blade even deeper."</i>
-    <br>— Kenshin Himura (Rurouni Kenshin)
+    <i>"If things were to change, do you think you could ever fall in love with me? Or fulfill a dream for which I long? The world is about to change. That's why I'm here now. I've come and this will mean a new beginning for my life."</i>
+    <br>— Morgan Le Fay (Ah! My Goddess: The Movie)
   </blockquote>
-  <img src="https://upload.wikimedia.org/wikipedia/en/7/7d/Tomo1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/ohmygoddess/images/2/29/Morgan1.jpg/revision/latest?cb=20100815190221" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
