@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"If things were to change, do you think you could ever fall in love with me? Or fulfill a dream for which I long? The world is about to change. That's why I'm here now. I've come and this will mean a new beginning for my life."</i>
-    <br>— Morgan Le Fay (Ah! My Goddess: The Movie)
+    <i>"Hope is harmony. A just heart, moving toward the light. That is all. Despair is hope's polar opposite. It is messy and confusing. Despair swallows up love, hatred, and everything else. Because not knowing where you will end up is despair. Despair is what even you cannot predict. Only despair's unpredictability will save you from a boring future."</i>
+    <br>— Junko Enoshima (Danganronpa 3: The End of Hope's Peak High School - Despair Arc)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/ohmygoddess/images/2/29/Morgan1.jpg/revision/latest?cb=20100815190221" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/danganronpa/images/2/20/Danganronpa_3_-_Junko_Enoshima_Sidebar.png/revision/latest/scale-to-width/360?cb=20170529210209" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
