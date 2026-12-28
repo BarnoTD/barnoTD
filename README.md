@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Seriously, enslavement is funny..."</i>
-    <br>— Near (Death Note)
+    <i>"To enjoy my youth properly. She might've been talking about something like this. To live without thinking about consequences or what's around me with all my strength. That's what it was about..."</i>
+    <br>— Maiko Shuu (Nisekoi: False Love)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/deathnote/images/a/a9/Manga_character_icon_Near.jpg/revision/latest/scale-to-width-down/1200?cb=20250701061212" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/nisekoi/images/e/e6/Sh%C5%ABMaiko.png/revision/latest?cb=20150606221320" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
