@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"To enjoy my youth properly. She might've been talking about something like this. To live without thinking about consequences or what's around me with all my strength. That's what it was about..."</i>
-    <br>— Maiko Shuu (Nisekoi: False Love)
+    <i>"In our society, letting others find out that you're a nice person is a very risky move. It's extremely likely that someone would take advantage of that."</i>
+    <br>— Senjougahara Hitagi (Bakemonogatari)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/nisekoi/images/e/e6/Sh%C5%ABMaiko.png/revision/latest?cb=20150606221320" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/bakemonogatari1645/images/0/0a/Bake_senjo.jpg/revision/latest/scale-to-width-down/1200?cb=20200716225404" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
