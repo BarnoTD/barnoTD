@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"In our society, letting others find out that you're a nice person is a very risky move. It's extremely likely that someone would take advantage of that."</i>
-    <br>— Senjougahara Hitagi (Bakemonogatari)
+    <i>"Just by living, people hurt others without even realizing it. So long as humanity exists, hate will also exist. There is no peace in this cursed world. War is just a crime paid for by the pain of the defeated..."</i>
+    <br>— Pain (Naruto)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/bakemonogatari1645/images/0/0a/Bake_senjo.jpg/revision/latest/scale-to-width-down/1200?cb=20200716225404" height="250"style="border-radius:8px;">
+  <img src="https://i.redd.it/cuakrfkwkfz61.jpg" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
