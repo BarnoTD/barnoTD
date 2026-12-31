@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"Just by living, people hurt others without even realizing it. So long as humanity exists, hate will also exist. There is no peace in this cursed world. War is just a crime paid for by the pain of the defeated..."</i>
-    <br>— Pain (Naruto)
+    <i>"I have my own method of bending spoons. (bends the spoon with his hands) Ha! Muscle over mind!"</i>
+    <br>— Ash Ketchum (Pokémon)
   </blockquote>
-  <img src="https://i.redd.it/cuakrfkwkfz61.jpg" height="250"style="border-radius:8px;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/e/e4/Ash_Ketchum_Journeys.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
