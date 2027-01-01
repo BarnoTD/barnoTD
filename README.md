@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"I have my own method of bending spoons. (bends the spoon with his hands) Ha! Muscle over mind!"</i>
-    <br>— Ash Ketchum (Pokémon)
+    <i>"You can't do anything about what doesn't exist. In the end, humans have to settle for what's in front of them."</i>
+    <br>— Kyon (The Melancholy of Haruhi Suzumiya)
   </blockquote>
-  <img src="https://upload.wikimedia.org/wikipedia/en/e/e4/Ash_Ketchum_Journeys.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/haruhi/images/f/f7/Kyon_Profile.png/revision/latest?cb=20240113071352" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
