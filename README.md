@@ -45,9 +45,9 @@
 <!-- ANIME_QUOTE_START -->
 <div align="center">
   <blockquote style="font-style: italic;">
-    <i>"You can't do anything about what doesn't exist. In the end, humans have to settle for what's in front of them."</i>
-    <br>— Kyon (The Melancholy of Haruhi Suzumiya)
+    <i>"If you want to get to know someone, you need to make an effort to learn why they're angry."</i>
+    <br>— Mito Freecss (Hunter x Hunter)
   </blockquote>
-  <img src="https://static.wikia.nocookie.net/haruhi/images/f/f7/Kyon_Profile.png/revision/latest?cb=20240113071352" height="250"style="border-radius:8px;">
+  <img src="https://static.wikia.nocookie.net/hunterxhunter/images/f/f0/HxH2011_EP26_Mito_Portrait.png/revision/latest?cb=20230326020526" height="250"style="border-radius:8px;">
 </div>
 <!-- ANIME_QUOTE_END -->
